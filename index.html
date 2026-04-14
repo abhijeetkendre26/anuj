@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Anuj!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="loader">
+        <div class="loader-content">
+            <h1 class="loader-text">Loading the Birthday message...</h1>
+            <div class="spinner"></div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main-content" class="hidden">
+        <canvas id="confetti-canvas"></canvas>
+        
+        <!-- Hero Section -->
+        <header class="hero">
+            <div id="particles-js"></div>
+            <div class="hero-content" style="opacity: 0; transform: translateY(50px);">
+                <h2 class="sub-heading">To the biggest Virat Kohli & RCB Fan</h2>
+                <h1 class="main-heading">
+                    <span class="gold-text">Happy</span> <span class="red-text">Birthday</span>
+                    <br>
+                    <span class="glow-text title-anim">Anuj!</span>
+                </h1>
+                <p class="wish-text wish-anim">Happy Birthday Meri Jaan 🎂🎉🫂</p>
+                <button id="surprise-btn" class="rcb-btn">Unleash the Celebration</button>
+            </div>
+            <div class="decorator-number left"> 1</div>
+            <div class="decorator-number right">8</div>
+        </header>
+
+        <!-- Gallery Section -->
+        <section class="gallery-section">
+            <h2 class="gallery-title">Memories of the Anuj</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="anuj.png" alt="Anuj 1"></div>
+                <div class="gallery-item"><img src="anuj2.png" alt="Anuj 2"></div>
+                <div class="gallery-item"><img src="anuj3.png" alt="Anuj 3"></div>
+                <div class="gallery-item"><img src="anuj4.png" alt="Anuj 4"></div>
+                <div class="gallery-item"><img src="anuj5.png" alt="Anuj 5"></div>
+                <div class="gallery-item"><img src="anuj6.png" alt="Anuj 6"></div>
+                <div class="gallery-item"><img src="anuj7.png" alt="Anuj 7"></div>
+                <div class="gallery-item"><img src="anuj8.png" alt="Anuj 8"></div>
+                <div class="gallery-item"><img src="anuj9.png" alt="Anuj 9"></div>
+            </div>
+        </section>
+        
+        <!-- Footer -->
+        <footer>
+            <p>Made with ❤️ to celebrate the birthday of Anuj!</p>
+        </footer>
+    </main>
+
+    <!-- Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
